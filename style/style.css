@@ -1,0 +1,305 @@
+/* Importar fuentes de Google */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Open+Sans:wght@400;600;700&display=swap');
+
+/* Variables de color */
+:root {
+    --color-primary: #8a2be2; /* Morado Teletuby (Tinky Winky) */
+    --color-secondary: #ff4500; /* Naranja rojizo (Po/Dipsy) */
+    --color-accent-green: #32cd32; /* Verde lima (Dipsy) */
+    --color-accent-yellow: #ffd700; /* Amarillo (Laa-Laa) */
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-background-light: #f0f2f5;
+    --color-background-dark: #2c3e50;
+    --color-button-hover: #ff6347; /* Un naranja más suave para hover */
+    --color-link: #1e90ff; /* Azul para enlaces */
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text-dark);
+    background-color: var(--color-background-light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-link);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 2.5em;
+    color: var(--color-text-dark); /* Color más oscuro para el título principal */
+}
+
+h3 {
+    font-size: 2em;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    margin: 10px 5px 0 0;
+}
+
+.primary-btn {
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+}
+
+.primary-btn:hover {
+    background-color: var(--color-button-hover);
+    text-decoration: none;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.secondary-btn:hover {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    text-decoration: none;
+}
+
+/* Header */
+.header {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    color: var(--color-text-light);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li {
+    margin-left: 25px;
+}
+
+.main-nav ul li a {
+    color: var(--color-text-light);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    color: var(--color-accent-yellow);
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--color-accent-yellow); /* Fondo amarillo para la sección principal */
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 700px;
+    z-index: 1;
+}
+
+.hero-content h2 {
+    color: var(--color-text-dark);
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: var(--color-text-dark);
+}
+
+.hero-image {
+    width: 300px; /* Tamaño de la imagen hero */
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    display: flex; /* Para centrar la imagen dentro */
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-primary); /* Fondo mientras carga la imagen */
+    z-index: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Info Section */
+.info-section {
+    padding: 60px 0;
+    background-color: var(--color-background-light);
+    text-align: center;
+}
+
+.info-section h3 {
+    color: var(--color-primary);
+    margin-bottom: 25px;
+}
+
+.info-section p {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.feature-item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+}
+
+.feature-item .icon {
+    font-size: 3em;
+    color: var(--color-secondary);
+    margin-bottom: 15px;
+}
+
+.feature-item h4 {
+    color: var(--color-secondary);
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+/* Call to Action Section (Adoptar) */
+.call-to-action-section {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.call-to-action-section h3 {
+    color: var(--color-text-light);
+    margin-bottom: 20px;
+}
+
+.call-to-action-section p {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+.teletubbies-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.teletuby-card {
+    background-color: #fff;
+    color: var(--color-text-dark);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.teletuby-card:hover {
+    transform: translateY(-8px);
+}
+
+.teletuby-card .teletuby-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    overflow: hidden;
+    background-color: var(--color-background-light); /* Fondo mientras carga la imagen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.teletuby-card .teletuby-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a{
+    text-decoration: none;
+    color: var(--color-link);
+}
